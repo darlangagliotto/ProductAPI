@@ -2,6 +2,7 @@ using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using ProductCatalogApi.Dtos;
 using ProductCatalogApi.Services;
+using ProductCatalogApi.Interfaces;
 
 namespace ProductCatalogApi.Controllers
 {
@@ -10,8 +11,8 @@ namespace ProductCatalogApi.Controllers
     [Authorize]
     public class ProductsController : ControllerBase
     {
-        private readonly ProductService _service;
-        public ProductsController(ProductService service)
+        private readonly IProductService _service;
+        public ProductsController(IProductService service)
         {
             _service = service;
         }

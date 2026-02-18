@@ -10,5 +10,6 @@ namespace ProductCatalogApi.Interfaces
 
         Task<ProductResponseDto> CreateAsync(ProductRequestDto request);
 
+        Task<bool> DeleteAsync(Guid id);
     }
 }
