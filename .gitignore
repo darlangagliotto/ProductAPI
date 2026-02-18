@@ -1,0 +1,48 @@
+# Build
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Test results
+TestResults/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Rider
+.idea/
+*.sln.iml
+
+# Others
+*.swp
+*.tmp
+
+# Dotnet tools
+*.db
+
+# Visual Studio
+.vs/
+
+# Auto-generated
+*.GeneratedMSBuildEditorConfig.editorconfig
+*.AssemblyInfo.cs
+*.csproj.nuget.g.props
+*.csproj.nuget.g.targets
+*.csproj.FileListAbsolute.txt
+*.cache
+*.pdb
+*.deps.json
+*.runtimeconfig.json
+*.staticwebassets.*
